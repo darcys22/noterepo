@@ -40,6 +40,12 @@ git worktree list
 ```
 
 ### 3) When you’re done, remove the extra worktree
+3-a: maybe merge it back into the main repo
+```
+git merge bugfix/small-thing
+```
+
+then we can get rid of the worktree
 
 ```bash
 # run this from the original repo folder
